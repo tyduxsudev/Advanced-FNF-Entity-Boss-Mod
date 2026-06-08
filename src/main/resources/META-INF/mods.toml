@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="entitymod"
+version="1.0.0"
+displayName="FNF Entity Mod"
+credits="Nyxr Shadowrly"
+authors="Nyxr Shadowrly"
+description='''
+Мод добавляет персонажей A.G.O.T.I, Aldryx, Solazar и Никусу!
+'''
+
+[[dependencies.entitymod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.entitymod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
